@@ -12,7 +12,8 @@
 	"autoMod": {
 		"maxConcurrent": 10,
 		"reasoningEffort": "none",
-		"toolCall": "off"
+		"toolCall": "off",
+		"actions": "off"
 	},
 	"reputation": {
 		"featureAccess": {},
